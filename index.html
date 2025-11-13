@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C.J.F. Architectural Design Studio</title>
+  <meta name="description" content="Sustainable and innovative architecture by Ar. Christian John V. Francisco" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Simple fade-in animation */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 1s ease;
+    }
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-gray-900 to-black text-white font-sans">
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-black/60 backdrop-blur-md fixed top-0 w-full z-50">
+    <h1 class="text-2xl font-bold text-blue-400">C.J.F. Architectural</h1>
+    <button id="menu-btn" class="md:hidden">
+      <div class="space-y-1">
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+      </div>
+    </button>
+    <ul id="menu" class="md:flex md:space-x-8 text-gray-300 hidden">
+      <li><a href="#home" class="hover:text-blue-400 transition">Home</a></li>
+      <li><a href="#about" class="hover:text-blue-400 transition">About</a></li>
+      <li><a href="#services" class="hover:text-blue-400 transition">Services</a></li>
+      <li><a href="#marketing" class="hover:text-blue-400 transition">Marketing Strategy</a></li>
+      <li><a href="#contact" class="hover:text-blue-400 transition">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-5xl md:text-6xl font-bold text-blue-400 mb-4 fade-up">Designing Spaces, Sustaining Futures.</h1>
+    <p class="text-gray-300 max-w-2xl mb-6 fade-up">
+      C.J.F. Architectural Design Studio delivers sustainable, innovative, and people-centered architecture that shapes communities for a better tomorrow.
+    </p>
+    <a href="#contact" class="px-6 py-3 bg-blue-500 hover:bg-blue-600 rounded-full text-white font-semibold transition fade-up">Contact Us</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="min-h-screen px-8 py-20 bg-gray-900">
+    <h2 class="text-4xl font-bold text-blue-400 mb-8 fade-up">About Us</h2>
+    <p class="text-gray-300 mb-6 max-w-3xl fade-up">
+      Founded in 2020 by Ar. Christian John V. Francisco, C.J.F. Architectural Design Studio is a firm dedicated to climate-responsive, cost-efficient, and community-driven architecture. With a focus on sustainability and innovation, the studio provides architectural solutions that reflect each client's unique identity.
+    </p>
+    <div class="grid md:grid-cols-2 gap-8 fade-up">
+      <div>
+        <h3 class="text-2xl font-semibold text-blue-300 mb-2">Mission</h3>
+        <p class="text-gray-400">To be a leading architectural firm recognized for innovative, sustainable, and people-centered design solutions.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-blue-300 mb-2">Vision</h3>
+        <p class="text-gray-400">To provide thoughtful, cost-efficient, and sustainable design solutions that reflect each client’s unique needs and identity.</p>
+      </div>
+    </div>
+
+    <div class="mt-10 fade-up">
+      <h3 class="text-2xl font-semibold text-blue-300 mb-4">Core Values (S.I.P.A.G)</h3>
+      <ul class="grid md:grid-cols-5 gap-4 text-center">
+        <li class="bg-gray-800 p-4 rounded-xl hover:bg-gray-700 transition">Sustainability</li>
+        <li class="bg-gray-800 p-4 rounded-xl hover:bg-gray-700 transition">Innovation</li>
+        <li class="bg-gray-800 p-4 rounded-xl hover:bg-gray-700 transition">Professionalism</li>
+        <li class="bg-gray-800 p-4 rounded-xl hover:bg-gray-700 transition">Aesthetics</li>
+        <li class="bg-gray-800 p-4 rounded-xl hover:bg-gray-700 transition">Growth</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="min-h-screen px-8 py-20 bg-gray-800">
+    <h2 class="text-4xl font-bold text-blue-400 mb-8 fade-up">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:scale-105 transition fade-up">
+        <h3 class="text-xl font-semibold text-white mb-2">Green & Sustainable Architecture</h3>
+        <p class="text-gray-400 text-sm">Delivering functional, aesthetic, and sustainable design solutions tailored to your needs.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:scale-105 transition fade-up">
+        <h3 class="text-xl font-semibold text-white mb-2">Interior Design Consultancy</h3>
+        <p class="text-gray-400 text-sm">Delivering functional, aesthetic, and sustainable design solutions tailored to your needs.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:scale-105 transition fade-up">
+        <h3 class="text-xl font-semibold text-white mb-2">Project Estimation Consultancy</h3>
+        <p class="text-gray-400 text-sm">Delivering functional, aesthetic, and sustainable design solutions tailored to your needs.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:scale-105 transition fade-up">
+        <h3 class="text-xl font-semibold text-white mb-2">Surveying Services</h3>
+        <p class="text-gray-400 text-sm">Delivering functional, aesthetic, and sustainable design solutions tailored to your needs.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-blue-400/20 hover:scale-105 transition fade-up">
+        <h3 class="text-xl font-semibold text-white mb-2">Landscaping Design & Planning</h3>
+        <p class="text-gray-400 text-sm">Delivering functional, aesthetic, and sustainable design solutions tailored to your needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marketing Strategy -->
+  <section id="marketing" class="min-h-screen px-8 py-20 bg-gray-900">
+    <h2 class="text-4xl font-bold text-blue-400 mb-8 fade-up">Marketing Strategy</h2>
+    <p class="text-gray-300 max-w-3xl mb-6 fade-up">
+      Our marketing approach focuses on engaging clients through storytelling, sustainability advocacy, and digital outreach. We aim to inspire eco-conscious audiences while building long-term client relationships.
+    </p>
+    <ul class="list-disc ml-8 text-gray-300 space-y-2 mb-8 fade-up">
+      <li><strong>Target Market:</strong> Environment-conscious homeowners, developers, real estate owners, and institutions.</li>
+      <li><strong>Platforms:</strong> Facebook, Instagram, LinkedIn, and YouTube.</li>
+      <li><strong>Content Marketing:</strong> Design showcases, sustainability education, and client success stories.</li>
+      <li><strong>Influencer Collaborations:</strong> Partnerships with eco-lifestyle and sustainable design advocates.</li>
+    </ul>
+    <div class="bg-gray-800 p-6 rounded-xl shadow-inner fade-up">
+      <h3 class="text-2xl text-blue-300 mb-4 text-center">Marketing Flow Diagram</h3>
+      <p class="text-gray-400 text-center">Online Campaigns → Social Media Engagement → Client Inquiry → CRM Follow-Up → Community Projects → Brand Advocacy</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="min-h-screen px-8 py-20 bg-gray-800">
+    <h2 class="text-4xl font-bold text-blue-400 mb-8 fade-up">Contact Us</h2>
+    <div class="space-y-3 text-gray-300 fade-up">
+      <p><strong>Architect:</strong> Ar. Christian John V. Francisco</p>
+      <p><strong>Phone:</strong> (+63) 995-333-7509</p>
+      <p><strong>Email:</strong> franciscochristianjohn0919@gmail.com</p>
+      <p><strong>Address:</strong> Blk 16 Lot 1, Sanja Mayor Subd., Borland, Tanza, Cavite</p>
+    </div>
+
+    <form class="mt-8 grid md:grid-cols-2 gap-4 max-w-2xl fade-up">
+      <input type="text" placeholder="Your Name" class="p-3 rounded bg-gray-900 border border-gray-700 text-white" />
+      <input type="email" placeholder="Your Email" class="p-3 rounded bg-gray-900 border border-gray-700 text-white" />
+      <textarea placeholder="Your Message" class="md:col-span-2 p-3 rounded bg-gray-900 border border-gray-700 text-white h-32"></textarea>
+      <button type="submit" class="md:col-span-2 bg-blue-500 hover:bg-blue-600 p-3 rounded text-white font-semibold">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-500 text-center py-6">
+    <p>© 2025 C.J.F. Architectural Design Studio | Designed by Ar. Christian John V. Francisco</p>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const menu = document.getElementById("menu");
+    menuBtn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+
+    // Fade-up animation on scroll
+    const fadeElements = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.1 });
+
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
